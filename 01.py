@@ -33,9 +33,7 @@ def show():
     print(SQL.get())
     print(Data_Analysis.get())
 
-Button(window,width=10, text="Show", command=show).place(x=20, y=150)
-
-# we need to create three Ceckbuttons for skill section of our form
+# we need to create three Check buttons for skill section of our form
 Label(window,text="Skills:").place(x=20, y=180)
 python=BooleanVar()
 Checkbutton(window,text="Python",variable=python).place(x=20, y=210)
